@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/HeapCare.OtpService.Core/HeapCare.OtpService.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/HeapCare.OtpService.Tests/HeapCare.OtpService.Tests.csproj" />
+  </Folder>
+</Solution>
